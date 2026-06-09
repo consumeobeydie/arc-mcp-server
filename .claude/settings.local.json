@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__arc-testnet__get_network_info",
+      "mcp__arc-testnet__get_agent_info"
+    ]
+  }
+}
